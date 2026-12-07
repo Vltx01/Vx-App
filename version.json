@@ -1,7 +1,7 @@
 {
-  "latestVersion": "66.0",
-  "minVersion": "66.0",
-  "downloadUrl": "https://github.com/Vltx01/Vx-App/releases/download/v66.0/ValetaxApp.apk",
-  "checksum": "322e402797e0f1042ebd86dd1a889e8b1e34144330cc7d6d74888b412b41c8b7",
-  "releaseNotes": "New release"
+  "latestVersion": "67.0",
+  "minVersion": "67.0",
+  "downloadUrl": "https://github.com/Vltx01/Vx-App/releases/download/v67.0/ValetaxApp.apk",
+  "checksum": "a271860b8e2a2a79c73ff93cbd28f4dc501d9c62a83c5e4340630905604a9593",
+  "releaseNotes": "We’ve squashed several bugs to enhance performance and ensure a smoother user experience."
 }
